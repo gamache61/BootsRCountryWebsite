@@ -47,12 +47,6 @@ window.SITE = {
       "buy": "https://buy.stripe.com/00w5kD2Vd6f40EKcyRbZe0Z"
     },
     {
-      "title": "Catch You On The Flip Flop",
-      "style": "",
-      "audio": "Catch You On the Flip Flop.wav",
-      "lyrics": ""
-    },
-    {
       "title": "Don’t You Ever Wonder",
       "style": "",
       "audio": "Dont You Ever Wonder demo.mp3",
