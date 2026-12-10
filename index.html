@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boots R Country</title>
+<meta name="description" content="Songs by Boots R Country">
+<style>
+:root{--night:#1c1230;--cream:#fbeed3;--gold:#f2b441;--rust:#b4512b;--wood:#2a1a14}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--wood);color:var(--cream);font:18px/1.6 Georgia,serif}
+header{position:relative;overflow:hidden;min-height:max(660px,92vh);text-align:center;background:linear-gradient(#0b0720,#3b1450 38%,#a3283f 66%,#f2792b 82%,#ffc857)}
+i.s{position:absolute;width:3px;height:3px;border-radius:9px;background:#fff;animation:tw 3s infinite}@keyframes tw{50%{opacity:.15}}
+.beam{position:absolute;top:-60px;width:170px;height:115%;transform-origin:50% 0;background:linear-gradient(#fff3c8aa,#fff0);clip-path:polygon(45% 0,55% 0,100% 100%,0 100%);animation:sw 6s ease-in-out infinite alternate}
+.l{left:4%}.r{right:4%;animation-delay:-6s}@keyframes sw{from{transform:rotate(-38deg)}to{transform:rotate(18deg)}}
+.sun{position:absolute;left:50%;bottom:-170px;width:1100px;height:1100px;margin-left:-550px;margin-bottom:-300px;border-radius:50%;background:repeating-conic-gradient(#ffd97a55 0 6deg,#0000 6deg 15deg);animation:spin 60s linear infinite}
+.sun:after{content:"";position:absolute;inset:370px;border-radius:50%;background:#ffe39a;box-shadow:0 0 90px 40px #ffc857}@keyframes spin{to{transform:rotate(360deg)}}
+.title{position:relative;z-index:3;padding-top:70px}h1{font:900 clamp(54px,11vw,140px)/.95 Rockwell,"Roboto Slab",Georgia,serif;text-transform:uppercase;letter-spacing:3px;color:#fff4d6;text-shadow:0 0 12px #ffb52e,0 0 34px #ff5a36,5px 7px 0 #2a1a14;animation:glow 2.4s ease-in-out infinite alternate}
+@keyframes glow{to{text-shadow:0 0 22px #ffd060,0 0 70px #ff3d6e,5px 7px 0 #2a1a14}}
+.tag{display:inline-block;margin:24px 0;padding:6px 28px;background:#2a1a14;border:2px solid #f2b441;font-style:italic;font-size:24px;transform:rotate(-2deg)}
+.btn{display:table;margin:0 auto;background:#f2b441;color:#2a1a14;padding:14px 40px;border-radius:40px;font-weight:bold;font-size:21px;text-decoration:none;box-shadow:0 0 28px #ffd060;animation:pulse 1.4s infinite alternate}@keyframes pulse{to{transform:scale(1.07)}}
+.boot{position:absolute;z-index:3;bottom:105px;width:clamp(90px,15vw,200px);filter:drop-shadow(0 8px 6px #0008);animation:tap 1s ease-in-out infinite;transform-origin:50% 95%}
+.bl{left:5%}.br{right:5%;scale:-1 1;animation-delay:.5s}@keyframes tap{50%{transform:rotate(-11deg)}}
+.hills{position:absolute;z-index:1;left:0;bottom:0;width:100%;height:210px}
+.road{position:absolute;z-index:2;left:0;bottom:0;width:100%;height:62px;background:#25212a;border-top:4px solid #ddd}.road:after{content:"";position:absolute;left:0;right:0;top:28px;height:7px;background:repeating-linear-gradient(90deg,#f5d75a 0 70px,#0000 70px 130px);animation:rd .35s linear infinite}@keyframes rd{to{background-position:-130px 0}}
+.truck{position:absolute;z-index:4;bottom:18px;width:clamp(260px,34vw,420px);animation:go 12s linear infinite;animation-delay:-6s}@keyframes go{from{left:-450px}to{left:100%}}
+.w{animation:spin .6s linear infinite}
+b.n{position:absolute;z-index:2;bottom:180px;font-size:44px;color:#fff4d6;text-shadow:0 0 10px #ffb52e;opacity:0;animation:up 6s linear infinite}@keyframes up{15%{opacity:1}to{transform:translateY(-380px) rotate(25deg);opacity:0}}
+main{max-width:1100px;margin:0 auto;padding:50px 20px}
+h2{text-align:center;color:var(--gold);font-size:34px;margin-bottom:30px;text-transform:uppercase;letter-spacing:3px}
+.song{background:#3a251c;border:2px solid #6b432c;border-radius:8px;padding:22px;margin-bottom:22px}
+.song h3{font-size:26px}
+.song small{color:var(--gold);font-style:italic}
+audio{width:100%;margin-top:14px}
+details{margin-top:14px}
+summary{cursor:pointer;color:var(--gold);font-weight:bold}
+.lyrics{white-space:pre-wrap;padding-top:12px}
+.about{text-align:center;margin-top:50px}
+.about p{margin-bottom:16px}
+footer{text-align:center;padding:26px;border-top:2px solid #6b432c;font-size:15px;opacity:.8}
+.video{margin-bottom:22px}
+.video h3{margin-bottom:8px}
+.video iframe,.video video{width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#000}
+.empty{text-align:center;font-style:italic}
+#gear{background:none;border:0;color:var(--cream);font-size:28px;cursor:pointer;display:block;margin:14px auto 0;opacity:.6}
+dialog{margin:auto;width:min(640px,94vw);max-height:92vh;background:#3a251c;color:var(--cream);border:2px solid var(--gold);border-radius:10px;padding:22px}
+dialog::backdrop{background:#000a}
+dialog h3{color:var(--gold);margin:18px 0 8px}
+dialog input,dialog textarea,dialog select{width:100%;padding:9px;margin-bottom:8px;border:1px solid #6b432c;border-radius:4px;background:var(--cream);color:var(--wood);font:16px Georgia,serif}
+dialog label{display:block;font-size:14px}
+dialog button{padding:8px 16px;border:0;border-radius:4px;background:var(--gold);color:var(--wood);font:bold 15px Georgia,serif;cursor:pointer;margin:2px}
+.row{display:flex;align-items:center;gap:4px;margin-bottom:6px}
+.row span{flex:1}
+nav{display:flex;justify-content:center;gap:26px;padding:12px;background:var(--night)}
+nav a{color:var(--gold);text-decoration:none;font-weight:bold}
+.missing{color:var(--gold);margin-top:8px}
+#list{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:22px}
+#list .song{flex:1 1 300px;max-width:520px;min-width:0;margin:0}
+.song iframe,.song video{width:100%;aspect-ratio:16/9;border:0;border-radius:8px;background:#000;margin-top:14px}
+.edit{margin-top:14px;padding:8px 18px;border:0;border-radius:4px;background:var(--gold);color:var(--wood);font:bold 15px Georgia,serif;cursor:pointer}
+.about,#videos{max-width:760px;margin-left:auto;margin-right:auto}
+.demo{font-size:14px;opacity:.8;margin-top:6px}
+a.buy{display:block;text-align:center;margin-top:14px;padding:11px;border-radius:40px;background:var(--gold);color:var(--wood);font-weight:bold;text-decoration:none}
+</style>
+</head>
+<body>
+<nav><a href="#songs">Songs</a><a href="#about">About</a></nav>
+<header><i class="s" style="left:32.4%;top:7.5%;animation-delay:2.0s"></i><i class="s" style="left:7.2%;top:26.8%;animation-delay:1.1s"></i><i class="s" style="left:5.8%;top:25.4%;animation-delay:0.1s"></i><i class="s" style="left:43.4%;top:3.5%;animation-delay:0.3s"></i><i class="s" style="left:42.5%;top:41.3%;animation-delay:0.4s"></i><i class="s" style="left:22.3%;top:31.4%;animation-delay:2.8s"></i><i class="s" style="left:57.7%;top:19.8%;animation-delay:2.9s"></i><i class="s" style="left:4.7%;top:42.9%;animation-delay:0.9s"></i><i class="s" style="left:14.4%;top:5.9%;animation-delay:0.9s"></i><i class="s" style="left:81.6%;top:9.0%;animation-delay:1.7s"></i><i class="s" style="left:63.9%;top:18.6%;animation-delay:1.6s"></i><i class="s" style="left:6.3%;top:3.0%;animation-delay:0.6s"></i><i class="s" style="left:68.0%;top:21.4%;animation-delay:0.9s"></i><i class="s" style="left:58.6%;top:22.7%;animation-delay:0.9s"></i><i class="s" style="left:79.4%;top:34.9%;animation-delay:0.7s"></i><i class="s" style="left:57.4%;top:26.3%;animation-delay:2.6s"></i><i class="s" style="left:72.9%;top:14.4%;animation-delay:2.9s"></i><i class="s" style="left:11.8%;top:20.9%;animation-delay:2.3s"></i><i class="s" style="left:15.2%;top:24.4%;animation-delay:0.1s"></i><i class="s" style="left:66.8%;top:38.2%;animation-delay:1.7s"></i><i class="s" style="left:87.5%;top:15.7%;animation-delay:2.1s"></i><i class="s" style="left:59.4%;top:29.0%;animation-delay:1.4s"></i><i class="s" style="left:84.0%;top:47.2%;animation-delay:1.4s"></i><i class="s" style="left:66.4%;top:3.0%;animation-delay:2.1s"></i><i class="s" style="left:64.7%;top:49.7%;animation-delay:2.5s"></i><i class="s" style="left:28.5%;top:19.3%;animation-delay:2.0s"></i><i class="s" style="left:2.3%;top:23.1%;animation-delay:0.5s"></i><i class="s" style="left:11.7%;top:2.9%;animation-delay:2.3s"></i><i class="s" style="left:12.9%;top:12.4%;animation-delay:1.2s"></i><i class="s" style="left:87.1%;top:4.0%;animation-delay:1.3s"></i><i class="s" style="left:54.9%;top:44.2%;animation-delay:2.5s"></i><i class="s" style="left:86.4%;top:13.9%;animation-delay:1.2s"></i><i class="s" style="left:35.9%;top:44.2%;animation-delay:2.9s"></i><i class="s" style="left:15.1%;top:8.8%;animation-delay:0.7s"></i><i class="s" style="left:23.3%;top:24.2%;animation-delay:1.8s"></i><i class="s" style="left:26.3%;top:0.2%;animation-delay:1.3s"></i><i class="s" style="left:36.9%;top:28.3%;animation-delay:2.9s"></i><i class="s" style="left:69.0%;top:25.8%;animation-delay:1.9s"></i><i class="s" style="left:67.6%;top:2.7%;animation-delay:2.7s"></i><i class="s" style="left:78.0%;top:43.7%;animation-delay:2.4s"></i><i class="s" style="left:39.2%;top:19.9%;animation-delay:0.3s"></i><i class="s" style="left:63.4%;top:3.1%;animation-delay:0.2s"></i><i class="s" style="left:20.9%;top:8.1%;animation-delay:1.0s"></i><i class="s" style="left:5.3%;top:0.0%;animation-delay:0.5s"></i><i class="s" style="left:10.1%;top:18.2%;animation-delay:0.1s"></i><i class="s" style="left:87.4%;top:30.7%;animation-delay:0.4s"></i><i class="s" style="left:25.2%;top:17.4%;animation-delay:1.1s"></i><i class="s" style="left:12.3%;top:42.4%;animation-delay:3.0s"></i><i class="s" style="left:46.6%;top:24.2%;animation-delay:0.3s"></i><i class="s" style="left:10.2%;top:17.1%;animation-delay:0.8s"></i><i class="s" style="left:82.9%;top:8.1%;animation-delay:0.1s"></i><i class="s" style="left:95.1%;top:26.4%;animation-delay:0.4s"></i><i class="s" style="left:54.3%;top:1.4%;animation-delay:1.6s"></i><i class="s" style="left:97.9%;top:43.2%;animation-delay:2.1s"></i><i class="s" style="left:26.1%;top:18.3%;animation-delay:0.5s"></i><i class="s" style="left:77.2%;top:26.6%;animation-delay:2.3s"></i><i class="s" style="left:33.0%;top:11.2%;animation-delay:2.4s"></i><i class="s" style="left:98.5%;top:42.6%;animation-delay:2.4s"></i><i class="s" style="left:81.8%;top:37.0%;animation-delay:0.7s"></i><i class="s" style="left:51.8%;top:17.8%;animation-delay:0.1s"></i><i class="s" style="left:2.8%;top:14.0%;animation-delay:0.8s"></i><i class="s" style="left:69.3%;top:47.8%;animation-delay:1.3s"></i><i class="s" style="left:93.7%;top:49.4%;animation-delay:2.9s"></i><i class="s" style="left:36.5%;top:11.0%;animation-delay:0.7s"></i><i class="s" style="left:19.7%;top:10.2%;animation-delay:1.9s"></i><i class="s" style="left:90.0%;top:42.0%;animation-delay:1.4s"></i><i class="s" style="left:65.3%;top:40.0%;animation-delay:0.3s"></i><i class="s" style="left:66.1%;top:45.5%;animation-delay:2.3s"></i><i class="s" style="left:75.0%;top:23.9%;animation-delay:0.5s"></i><i class="s" style="left:78.9%;top:16.6%;animation-delay:2.4s"></i><i class="s" style="left:97.2%;top:19.8%;animation-delay:1.2s"></i><i class="s" style="left:94.7%;top:36.2%;animation-delay:0.5s"></i><i class="s" style="left:12.7%;top:7.6%;animation-delay:2.7s"></i><i class="s" style="left:80.7%;top:7.3%;animation-delay:2.5s"></i><i class="s" style="left:98.0%;top:32.9%;animation-delay:1.1s"></i><i class="s" style="left:54.9%;top:6.5%;animation-delay:0.0s"></i><i class="s" style="left:97.1%;top:32.5%;animation-delay:1.6s"></i><i class="s" style="left:93.4%;top:21.7%;animation-delay:2.6s"></i><i class="s" style="left:82.6%;top:10.6%;animation-delay:0.8s"></i><i class="s" style="left:29.3%;top:12.0%;animation-delay:1.8s"></i><i class="s" style="left:25.9%;top:21.0%;animation-delay:0.4s"></i><i class="s" style="left:91.0%;top:17.7%;animation-delay:1.4s"></i><i class="s" style="left:58.3%;top:45.2%;animation-delay:1.3s"></i><i class="s" style="left:91.8%;top:25.1%;animation-delay:1.6s"></i><i class="s" style="left:52.4%;top:0.9%;animation-delay:1.3s"></i><i class="s" style="left:18.3%;top:0.2%;animation-delay:2.4s"></i><i class="s" style="left:17.2%;top:23.7%;animation-delay:2.2s"></i><i class="s" style="left:55.6%;top:16.3%;animation-delay:1.6s"></i><i class="s" style="left:55.5%;top:39.2%;animation-delay:0.3s"></i><i class="s" style="left:56.0%;top:12.4%;animation-delay:0.8s"></i><div class="sun"></div><div class="beam l"></div><div class="beam r"></div>
+<div class="title"><h1>Boots R<br>Country</h1><div class="tag">My lyrics. Country sound.</div><a class="btn" href="#songs">▶ Hear the Songs</a></div>
+<b class="n" style="left:8%;animation-delay:0s">♪</b><b class="n" style="left:19%;animation-delay:2.4s">♫</b><b class="n" style="left:31%;animation-delay:4.1s">♪</b><b class="n" style="left:68%;animation-delay:1.2s">♫</b><b class="n" style="left:80%;animation-delay:3.3s">♪</b><b class="n" style="left:91%;animation-delay:5s">♫</b><svg class="hills" viewBox="0 0 1200 210" preserveAspectRatio="none"><path d="M0 110Q180 30 400 110T820 90T1200 70V210H0Z" fill="#5a2430"/><path d="M0 160Q300 90 640 155T1200 140V210H0Z" fill="#2a1a14"/></svg>
+<svg class="boot bl" viewBox="0 0 200 240" aria-hidden="true">
+<path d="M50 12Q80 30 105 12Q130 30 158 12L150 130Q150 160 175 172Q196 182 192 204H112L104 188Q80 204 40 204Q8 204 12 184Q16 168 48 160Q62 150 60 130Z" fill="#8a4524" stroke="#f2b441" stroke-width="5" stroke-linejoin="round"/>
+<path d="M12 204H104L112 204H192V218H150L146 232H116L112 218H14Z" fill="#2a1a14" stroke="#f2b441" stroke-width="3"/>
+<path d="M62 45Q105 105 148 45M64 72Q105 130 144 72M105 96V150" fill="none" stroke="#fbeed3" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M105 50l6 13 14 2-10 10 3 14-13-7-13 7 3-14-10-10 14-2z" fill="#f2b441"/>
+</svg><svg class="boot br" viewBox="0 0 200 240" aria-hidden="true">
+<path d="M50 12Q80 30 105 12Q130 30 158 12L150 130Q150 160 175 172Q196 182 192 204H112L104 188Q80 204 40 204Q8 204 12 184Q16 168 48 160Q62 150 60 130Z" fill="#8a4524" stroke="#f2b441" stroke-width="5" stroke-linejoin="round"/>
+<path d="M12 204H104L112 204H192V218H150L146 232H116L112 218H14Z" fill="#2a1a14" stroke="#f2b441" stroke-width="3"/>
+<path d="M62 45Q105 105 148 45M64 72Q105 130 144 72M105 96V150" fill="none" stroke="#fbeed3" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M105 50l6 13 14 2-10 10 3 14-13-7-13 7 3-14-10-10 14-2z" fill="#f2b441"/>
+</svg><div class="road"></div><svg class="truck" viewBox="0 0 390 112" aria-hidden="true"><rect x="5" y="8" width="225" height="70" rx="5" fill="#eee"/><rect x="5" y="58" width="225" height="9" fill="#b4512b"/>
+<text x="117" y="42" text-anchor="middle" font-family="Georgia" font-weight="bold" font-size="19" fill="#2a1a14">BOOTS R COUNTRY</text><rect x="5" y="76" width="320" height="10" fill="#222"/>
+<rect x="243" y="2" width="7" height="76" fill="#ccd"/><path d="M252 16H300L316 50L368 56L372 84H252Z" fill="#b02828"/><path d="M280 24H298L311 48H280Z" fill="#ffdc82"/><g transform="translate(35 92)"><circle r="17" fill="#111"/><g class="w"><circle r="9" fill="#ccd"/><path d="M-9 0H9M0 -9V9" stroke="#333" stroke-width="3"/></g></g><g transform="translate(73 92)"><circle r="17" fill="#111"/><g class="w"><circle r="9" fill="#ccd"/><path d="M-9 0H9M0 -9V9" stroke="#333" stroke-width="3"/></g></g><g transform="translate(265 92)"><circle r="17" fill="#111"/><g class="w"><circle r="9" fill="#ccd"/><path d="M-9 0H9M0 -9V9" stroke="#333" stroke-width="3"/></g></g><g transform="translate(303 92)"><circle r="17" fill="#111"/><g class="w"><circle r="9" fill="#ccd"/><path d="M-9 0H9M0 -9V9" stroke="#333" stroke-width="3"/></g></g><g transform="translate(350 92)"><circle r="17" fill="#111"/><g class="w"><circle r="9" fill="#ccd"/><path d="M-9 0H9M0 -9V9" stroke="#333" stroke-width="3"/></g></g></svg></header>
+<main>
+  <section id="songs">
+    <h2>My Songs</h2>
+    <div id="list"></div>
+  </section>
+  <section id="videos">
+    <h2>Videos</h2>
+    <div id="vids"></div>
+  </section>
+  <section class="about" id="about">
+    <h2>About</h2>
+<p>Every song here starts with me. I write the lyrics myself: the stories, the hooks and every line in between.</p>
+<p>Then AI writes the tune. It builds the melody, the instruments and the voice around my words, so you can hear them the way a country song should sound.</p>
+<p>The words are mine. AI helps me bring them to life.</p>
+  </section>
+</main>
+<footer>© <span id="year"></span> Boots R Country. All rights reserved.
+  <button id="gear" title="Owner menu" aria-label="Owner menu">⚙</button>
+</footer>
+
+<dialog id="lock">
+  <h3 id="lockTitle">🔒 Locked</h3>
+  <input type="password" id="pass" placeholder="Passcode">
+  <button id="unlock">Unlock</button><button class="close">Cancel</button>
+  <p id="wrong"></p>
+</dialog>
+
+<dialog id="menu">
+  <button class="close">Close</button>
+  <button id="lockNow">🔒 Lock</button>
+  <h3>Add or edit a song</h3>
+  <input id="title" placeholder="Title">
+  <input id="style" placeholder="Style (example: Country ballad)">
+  <label>MP3 file <input type="file" id="mp3" accept="audio/*,.mp4,.m4a"></label>
+  <input id="audio" placeholder="MP3 file name">
+  <textarea id="lyrics" rows="8" placeholder="Lyrics"></textarea>
+  <input id="price" placeholder="Price (example: $1.99)">
+  <input id="buy" placeholder="Stripe payment link (https://buy.stripe.com/...)">
+  <input id="video" placeholder="Video for this song: YouTube link or file name">
+  <label>Or pick a video file <input type="file" id="mp4" accept="video/*"></label>
+  <button id="save">Save</button><button id="clear">Clear</button>
+  <h3>Songs</h3><div id="songRows"></div>
+  <div id="oldVideos"><h3>Videos</h3><div id="videoRows"></div></div>
+  <h3>Publish</h3>
+  <p>1. Press Download songs.js.<br>2. On GitHub, upload songs.js beside index.html and the new demo files into the songs folder, then Commit. Do not upload the full songs: anyone could download them.</p>
+  <button id="download">Download songs.js</button>
+  <h3>Change passcode</h3>
+  <input type="password" id="newpass" placeholder="New passcode">
+  <button id="setpass">Change</button> <span id="passmsg"></span>
+</dialog>
+
+<script src="songs.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const published = window.SITE || { pass: "", songs: [], videos: [] };
+let data = JSON.parse(JSON.stringify(published));
+let editing = null;
+const picked = {};
+const path = name => encodeURIComponent(name.replace(/^songs\//, ""));
+const source = name => picked[name] || "songs/" + path(name);
+function warn(card, media, name) {
+  const places = ["Songs/" + path(name), path(name)];
+  let wanted = false;
+  media.addEventListener("play", () => wanted = true);
+  media.onerror = () => {
+    if (places.length) {
+      media.src = places.shift();
+      if (wanted) media.play().catch(() => {});
+      return;
+    }
+    if (!card.querySelector(".missing")) add(card, "p", "Can't play " + name + ". Put that file in the songs folder.", "missing");
+  };
+}
+
+const add = (parent, tag, text, cls) => {
+  const el = document.createElement(tag);
+  if (text) el.textContent = text;
+  if (cls) el.className = cls;
+  return parent.appendChild(el);
+};
+const hash = p => {
+  let x = 2166136261;
+  for (const c of p) x = Math.imul(x ^ c.charCodeAt(0), 16777619) >>> 0;
+  return x.toString(16).padStart(8, "0");
+};
+const youtubeId = u => (u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/) || [])[1];
+
+const DEMO = 60;
+function demoOnly(media) {
+  media.setAttribute("controlsList", "nodownload");
+  media.ontimeupdate = () => { if (media.currentTime >= DEMO) { media.pause(); media.currentTime = 0; } };
+}
+function player(card, link, title) {
+  const id = youtubeId(link);
+  if (id) {
+    const f = add(card, "iframe");
+    f.src = "https://www.youtube.com/embed/" + id + "?end=" + DEMO;
+    f.allowFullscreen = true;
+    f.title = title;
+  } else {
+    const m = add(card, "video");
+    m.controls = true;
+    m.preload = "metadata";
+    warn(card, m, link);
+    demoOnly(m);
+    m.src = source(link);
+  }
+}
+function editSong(song) {
+  clearForm();
+  editing = song;
+  for (const k of ["title", "style", "audio", "lyrics", "video", "price", "buy"]) $(k).value = song[k] || "";
+  $("menu").scrollTop = 0;
+  $("title").focus();
+}
+
+function render() {
+  const list = $("list"), vids = $("vids");
+  list.textContent = vids.textContent = "";
+  if (!data.songs.length) add(list, "p", "New songs coming soon.", "empty");
+  data.songs.sort((a, b) => a.title.localeCompare(b.title, undefined, { sensitivity: "base", numeric: true }));
+  data.songs.forEach(s => {
+    const card = add(list, "article", "", "song");
+    add(card, "h3", s.title);
+    add(card, "small", s.style);
+    if (s.audio || s.video) add(card, "p", "1 minute demo", "demo");
+    if (s.video) player(card, s.video, s.title);
+    if (s.audio) {
+      const a = add(card, "audio");
+      a.controls = true;
+      a.preload = "none";
+      warn(card, a, s.audio);
+      demoOnly(a);
+      a.src = source(s.audio);
+    }
+    if (s.lyrics) {
+      const d = add(card, "details");
+      add(d, "summary", "Lyrics");
+      add(d, "div", s.lyrics, "lyrics");
+    }
+    if (s.buy && s.buy.startsWith("https://buy.stripe.com/")) {
+      const b = add(card, "a", "Buy full song" + (s.price ? " " + s.price : ""), "buy");
+      b.href = s.buy;
+    }
+    if (unlocked) add(card, "button", "✎ Edit", "edit").onclick = () => { openMenu(); editSong(s); };
+  });
+  $("videos").hidden = $("oldVideos").hidden = !data.videos.length;
+  data.videos.forEach(v => {
+    const card = add(vids, "article", "", "video");
+    add(card, "h3", v.title);
+    player(card, v.link, v.title);
+  });
+  rows("songRows", data.songs, "song");
+  rows("videoRows", data.videos, "video");
+}
+
+function rows(boxId, items, type) {
+  const box = $(boxId);
+  box.textContent = "";
+  items.forEach((item, i) => {
+    const row = add(box, "div", "", "row");
+    add(row, "span", item.title);
+    const btn = (label, fn) => add(row, "button", label).onclick = fn;
+    if (type === "video") btn("▲", () => { if (i) { items.splice(i - 1, 0, items.splice(i, 1)[0]); changed(); } });
+    if (type === "song") btn("Edit", () => editSong(item));
+    btn("Delete", () => { if (confirm("Delete " + item.title + "?")) { items.splice(i, 1); changed(); } });
+  });
+}
+
+function changed() {
+  editing = null;
+  try { localStorage.setItem("boots-draft", JSON.stringify({ base: JSON.stringify(published), data })); } catch (e) {}
+  render();
+}
+function clearForm() {
+  editing = null;
+  for (const k of ["title", "style", "audio", "lyrics", "video", "price", "buy", "mp3", "mp4"]) $(k).value = "";
+}
+
+$("clear").onclick = clearForm;
+const pick = box => e => {
+  const f = e.target.files[0];
+  if (!f) return;
+  picked[f.name] = URL.createObjectURL(f);
+  $(box).value = f.name;
+};
+function wavClip(buf) {
+  const rate = buf.sampleRate, ch = Math.min(2, buf.numberOfChannels);
+  const n = Math.min(buf.length, DEMO * rate), fade = 2 * rate;
+  const view = new DataView(new ArrayBuffer(44 + n * ch * 2));
+  const text = (at, t) => [...t].forEach((c, i) => view.setUint8(at + i, c.charCodeAt(0)));
+  text(0, "RIFF"); view.setUint32(4, 36 + n * ch * 2, true); text(8, "WAVEfmt ");
+  view.setUint32(16, 16, true); view.setUint16(20, 1, true); view.setUint16(22, ch, true);
+  view.setUint32(24, rate, true); view.setUint32(28, rate * ch * 2, true);
+  view.setUint16(32, ch * 2, true); view.setUint16(34, 16, true);
+  text(36, "data"); view.setUint32(40, n * ch * 2, true);
+  const data = [...Array(ch)].map((_, c) => buf.getChannelData(c));
+  for (let i = 0; i < n; i++) {
+    const gain = Math.min(1, (n - i) / fade);
+    for (let c = 0; c < ch; c++) view.setInt16(44 + (i * ch + c) * 2, Math.max(-1, Math.min(1, data[c][i])) * gain * 32767, true);
+  }
+  return new Blob([view], { type: "audio/wav" });
+}
+async function makeDemo(file) {
+  if (/ demo\.wav$/i.test(file.name)) return;
+  $("save").disabled = true;
+  try {
+    const buf = await new OfflineAudioContext(2, 1, 32000).decodeAudioData(await file.arrayBuffer());
+    const name = file.name.replace(/\.[^.]+$/, "") + " demo.wav";
+    picked[name] = URL.createObjectURL(wavClip(buf));
+    $("audio").value = name;
+    const a = document.createElement("a");
+    a.href = picked[name];
+    a.download = name;
+    a.click();
+  } catch (err) {
+    alert("Could not make the 1 minute demo from that file.");
+    $("audio").value = "";
+  }
+  $("save").disabled = false;
+}
+let autoTitle = "";
+$("mp3").onchange = e => {
+  pick("audio")(e);
+  if (e.target.files[0]) makeDemo(e.target.files[0]);
+  const f = e.target.files[0];
+  if (!f || ($("title").value && $("title").value !== autoTitle)) return;
+  autoTitle = f.name.replace(/\.[^.]+$/, "").replace(/[-_\u2013\u2014]+/g, " ").replace(/\s+/g, " ").trim();
+  $("title").value = autoTitle;
+};
+$("mp4").onchange = pick("video");
+$("save").onclick = () => {
+  const val = k => $(k).value.trim();
+  const item = { title: val("title"), style: val("style"), audio: val("audio"), lyrics: val("lyrics"), video: val("video"), price: val("price"), buy: val("buy") };
+  if (!item.title) return alert("Add a title.");
+  if (item.buy && !item.buy.startsWith("https://buy.stripe.com/")) return alert("The Stripe link must start with https://buy.stripe.com/");
+  const same = (a, b) => a.trim().replace(/\s+/g, " ").toLowerCase() === b.trim().replace(/\s+/g, " ").toLowerCase();
+  const dup = data.songs.find(o => o !== editing && (same(o.title, item.title) || (item.audio && same(o.audio || "", item.audio))));
+  if (dup) return alert("That song is already on your list: " + dup.title);
+  const i = data.songs.indexOf(editing);
+  if (i >= 0) data.songs[i] = item; else data.songs.push(item);
+  clearForm();
+  changed();
+};
+$("download").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob(["window.SITE = " + JSON.stringify(data, null, 2) + ";\n"], { type: "text/javascript" }));
+  a.download = "songs.js";
+  a.click();
+};
+$("setpass").onclick = () => {
+  if ($("newpass").value.length < 4) return $("passmsg").textContent = "Use 4 or more characters.";
+  data.pass = hash($("newpass").value);
+  $("newpass").value = "";
+  $("passmsg").textContent = "Changed. Download songs.js and upload it.";
+  changed();
+};
+const isNew = p => !p || p === "a20a5e16";
+function getDraft() {
+  let draft = null;
+  try { draft = JSON.parse(localStorage.getItem("boots-draft")); } catch (e) {}
+  return draft && draft.base === JSON.stringify(published) ? draft.data : data;
+}
+const store = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
+let unlocked = false;
+try { unlocked = localStorage.getItem("boots-unlocked") === "1"; } catch (e) {}
+function openMenu() {
+  clearForm();
+  render();
+  $("menu").showModal();
+}
+$("lockNow").onclick = () => {
+  unlocked = false;
+  store("boots-unlocked");
+  $("menu").close();
+  clearForm();
+  render();
+};
+$("gear").onclick = () => {
+  if (unlocked) return openMenu();
+  $("pass").value = ""; $("wrong").textContent = "";
+  const first = isNew(getDraft().pass);
+  $("lockTitle").textContent = first ? "🔒 Create your passcode" : "🔒 Locked";
+  $("pass").placeholder = first ? "New passcode" : "Passcode";
+  $("lock").showModal();
+};
+$("unlock").onclick = () => {
+  const current = getDraft(), typed = $("pass").value, first = isNew(current.pass);
+  if (first && typed.length < 4) return $("wrong").textContent = "Use 4 or more characters.";
+  if (!first && hash(typed) !== current.pass) return $("wrong").textContent = "Wrong passcode.";
+  data = current;
+  if (first) { data.pass = hash(typed); changed(); }
+  unlocked = true;
+  store("boots-unlocked", "1");
+  $("lock").close();
+  openMenu();
+};
+$("pass").onkeydown = e => { if (e.key === "Enter") $("unlock").click(); };
+document.querySelectorAll(".close").forEach(b => b.onclick = () => b.closest("dialog").close());
+document.addEventListener("play", e => document.querySelectorAll("audio,video").forEach(m => m !== e.target && m.pause()), true);
+data = getDraft();
+render();
+$("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
